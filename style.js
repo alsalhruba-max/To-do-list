@@ -44,7 +44,6 @@ function addTask() {
     });
 }
 
-
 function startEdit(li, span, editBtn) {
     var input = document.createElement("input");
     input.type = "text";
@@ -67,7 +66,6 @@ function startEdit(li, span, editBtn) {
     });
 }
 
-
 function saveEdit(li, editBtn) {
     var input = li.querySelector(".edit-input");
     var span = li.querySelector("span");
@@ -88,4 +86,4 @@ function saveEdit(li, editBtn) {
 
     editBtn.textContent = "Edit";
     editBtn.className = "edit-btn";
-}+
+}
